@@ -249,7 +249,7 @@ export default function App() {
                   height: '100%',
                   background: gradStatus.status >= 2 ? '#16a34a' : '#2563eb',
                   borderRadius: 5,
-                }}
+                }} />
                             </div>
             {gradStatus.status === 2 && (
               <button
@@ -287,7 +287,7 @@ export default function App() {
             Coter et Prévisualiser {tradeSide}
           </button>
         </div>
-      </div>
+      </section>
 
       <div style={{ marginTop: 16, padding: 14, border: '1px solid #e2e8f0', borderRadius: 8 }}>
         <h3 style={{ marginTop: 0 }}>3. Réclamer les frais (FeeVault)</h3>
