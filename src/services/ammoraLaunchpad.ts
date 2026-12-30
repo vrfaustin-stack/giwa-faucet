@@ -308,3 +308,8 @@ export async function planFeeClaim(
     data,
     value: 0n,
     expectedInputFormatted: '0 ETH (Gaz uniquement)',
+    expectedOutputFormatted: `${claimableFormatted} WETH vers votre portefeuille`,
+    expectedFeesFormatted: 'Gaz réseau uniquement',
+    warnings: [],
+  };
+}
